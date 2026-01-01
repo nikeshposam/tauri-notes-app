@@ -1,0 +1,57 @@
+[
+    {
+      "id": "note-001",
+      "title": "Morning Routine",
+      "content": "Wake up at 6:30 AM\nDrink warm water\n15 mins stretching\nReview daily tasks",
+      "category": "Personal",
+      "tags": ["routine", "health"],
+      "createdAt": "2025-01-01T06:00:00Z",
+      "updatedAt": "2025-01-01T06:00:00Z",
+      "isPinned": true,
+      "isArchived": false
+    },
+    {
+      "id": "note-002",
+      "title": "Grocery List",
+      "content": "Milk\nEggs\nBrown bread\nFruits (apple, banana)\nVegetables",
+      "category": "Personal",
+      "tags": ["shopping"],
+      "createdAt": "2025-01-02T09:15:00Z",
+      "updatedAt": "2025-01-02T09:15:00Z",
+      "isPinned": false,
+      "isArchived": false
+    },
+    {
+      "id": "note-003",
+      "title": "Team Meeting Summary",
+      "content": "Discussed sprint progress\nTwo blockers identified in API module\nTesting to start by Thursday\nNext follow-up on Monday",
+      "category": "Work",
+      "tags": ["meeting", "sprint"],
+      "createdAt": "2025-01-03T11:30:00Z",
+      "updatedAt": "2025-01-03T11:30:00Z",
+      "isPinned": true,
+      "isArchived": false
+    },
+    {
+      "id": "note-004",
+      "title": "Deployment Checklist",
+      "content": "Code merged to main branch\nRun unit tests\nUpdate environment variables\nTake DB backup\nDeploy to production",
+      "category": "Work",
+      "tags": ["deployment", "checklist"],
+      "createdAt": "2025-01-04T14:45:00Z",
+      "updatedAt": "2025-01-04T14:45:00Z",
+      "isPinned": false,
+      "isArchived": false
+    },
+    {
+      "id": "note-005",
+      "title": "App Feature Ideas",
+      "content": "Voice-to-text notes\nColor-coded reminders\nOffline mode\nNote sharing",
+      "category": "Ideas",
+      "tags": ["features", "product"],
+      "createdAt": "2025-01-05T10:00:00Z",
+      "updatedAt": "2025-01-05T10:00:00Z",
+      "isPinned": false,
+      "isArchived": false
+    }
+  ]

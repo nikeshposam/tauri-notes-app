@@ -1,0 +1,6 @@
+CREATE TABLE notes (
+	id INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+	title TEXT,
+	description TEXT,
+	created_at REAL NOT NULL
+);

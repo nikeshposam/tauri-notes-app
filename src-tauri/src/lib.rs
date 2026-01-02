@@ -1,6 +1,6 @@
 mod commands;
 mod database;
-mod models;
+pub mod models;
 
 use database::connect_db;
 use sea_orm::DatabaseConnection;
